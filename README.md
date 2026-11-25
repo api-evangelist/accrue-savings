@@ -109,11 +109,28 @@ Model Context Protocol servers that expose the API to agents.
 
 - [Accrue Merchant API — candidate MCP tool surface](https://apis.io/servers/accrue-savings/accrue-merchant-api-candidate-mcp-tool-surface/)
 
-#### Overlays (1)
+#### Overlays (12)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Accrue Savings Banking Api Certification Overlay](https://apis.io/overlays/accrue-savings/accrue-savings-banking-api-certification-overlay/)
+- [Accrue Savings Counterparties Api Certification Overlay](https://apis.io/overlays/accrue-savings/accrue-savings-counterparties-api-certification-overlay/)
+- [Accrue Savings Counterpartytransfers Api Certification Overlay](https://apis.io/overlays/accrue-savings/accrue-savings-counterpartytransfers-api-certification-overlay/)
+- [Accrue Savings Externaltransactions Api Certification Overlay](https://apis.io/overlays/accrue-savings/accrue-savings-externaltransactions-api-certification-overlay/)
+- [Accrue Savings Linked Accounts Api Certification Overlay](https://apis.io/overlays/accrue-savings/accrue-savings-linked-accounts-api-certification-overlay/)
 - [Accrue Savings Merchant Api Overlay](https://apis.io/overlays/accrue-savings/accrue-savings-merchant-api-overlay/)
+- [Accrue Savings Rewards Api Certification Overlay](https://apis.io/overlays/accrue-savings/accrue-savings-rewards-api-certification-overlay/)
+- [Accrue Savings Users Api Certification Overlay](https://apis.io/overlays/accrue-savings/accrue-savings-users-api-certification-overlay/)
+- [Accrue Savings Wallets Api Certification Overlay](https://apis.io/overlays/accrue-savings/accrue-savings-wallets-api-certification-overlay/)
+- [Accrue Savings Webhook Events Api Certification Overlay](https://apis.io/overlays/accrue-savings/accrue-savings-webhook-events-api-certification-overlay/)
+- [Accrue Savings Webhooks Api Certification Overlay](https://apis.io/overlays/accrue-savings/accrue-savings-webhooks-api-certification-overlay/)
+- [Accrue Savings Widgets Api Certification Overlay](https://apis.io/overlays/accrue-savings/accrue-savings-widgets-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Accrue Savings API Rules](https://apis.io/rules/accrue-savings/accrue-savings-rules/)
 
 #### Security (3)
 
@@ -135,6 +152,12 @@ Published request limits.
 
 - [Accrue Savings Rate Limits](https://apis.io/rate-limits/accrue-savings/accrue-savings-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Accrue Savings Finops](https://apis.io/finops/accrue-savings/accrue-savings-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -153,18 +176,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.4** — strong · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 53.2 |
-| Contract governance | 18.2 |
-| Operational transparency | 55.3 |
+| Contract governance | 31.8 |
+| Operational transparency | 57.1 |
 | Developer ergonomics | 70.8 |
-| Access clarity | 28.9 |
+| Access clarity | 42.6 |
 
-**Agent readiness 39.2** — agent-ready (gated down from agent-native)
+**Agent readiness 38.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -189,8 +212,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 30.4** — Payments
+**Regulatory alignment 25.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/accrue-savings/](https://apis.io/providers/accrue-savings/).
 
