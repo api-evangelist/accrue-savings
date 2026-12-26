@@ -83,6 +83,9 @@ artifacts:
   heartbeat/2026-12-18.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-25.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -95,7 +98,7 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-12-12T092833.yml:
+  kin/checks-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -165,6 +168,12 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-20T005209.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/accrue-savings-lifecycle.yml:
@@ -240,38 +249,89 @@ artifacts:
   overlays/accrue-savings-banking-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
+  overlays/accrue-savings-banking-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/accrue-savings-counterparties-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/accrue-savings-counterparties-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   overlays/accrue-savings-counterpartytransfers-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
+  overlays/accrue-savings-counterpartytransfers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/accrue-savings-externaltransactions-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/accrue-savings-externaltransactions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/accrue-savings-gifts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/accrue-savings-identity-verification-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   overlays/accrue-savings-linked-accounts-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
+  overlays/accrue-savings-linked-accounts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/accrue-savings-merchant-api-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/accrue-savings-payment-intents-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/accrue-savings-payments-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/accrue-savings-rewards-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
+  overlays/accrue-savings-rewards-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/accrue-savings-simulations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/accrue-savings-sweepstakes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/accrue-savings-users-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/accrue-savings-users-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   overlays/accrue-savings-wallets-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
+  overlays/accrue-savings-wallets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/accrue-savings-webhook-events-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/accrue-savings-webhook-events-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   overlays/accrue-savings-webhooks-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
+  overlays/accrue-savings-webhooks-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/accrue-savings-widgets-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/accrue-savings-widgets-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   packages/accrue-savings-packages.yml:
     method: searched
